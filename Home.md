@@ -3,10 +3,10 @@ TAPAS Wiki
 
 This is the Wiki documentation for TAPAS. Since TAPAS is a collection of different tools and packages, its documentation is distributed for these different components
 
-- [GPO](../../blob/master/gpo/README.md): Gaussian Process Optimization
-- [HGF](../../blob/master/HGF/README.md): Hierarchical Gaussian Filter
-- [MICP](../../blob/master/MICP/Readme%20for%20MATLAB.pdf): Mixed-effects Inference for Classification Studies
-- [MPDCM](../../blob/master/mpdcm/README.md): Massively Parallel DCM
-- [PhysIO](../PhysIO/HOME.md): Physiological Noise Correction for fMRI
-- [SEM](../../blob/master/sem/README.md): SERIA Model for Eye Movements (saccades and anti-saccades) and Reaction Times
-- [VBLM](../../blob/master/VBLM/README.txt): Variational Bayesian Linear Regression
+- [GPO](../blob/master/gpo/README.md): Gaussian Process Optimization
+- [HGF](../blob/master/HGF/README.md): Hierarchical Gaussian Filter
+- [MICP](../blob/master/MICP/Readme%20for%20MATLAB.pdf): Mixed-effects Inference for Classification Studies
+- [MPDCM](../blob/master/mpdcm/README.md): Massively Parallel DCM
+- [PhysIO](PhysIO/HOME.md): Physiological Noise Correction for fMRI
+- [SEM](../blob/master/sem/README.md): SERIA Model for Eye Movements (saccades and anti-saccades) and Reaction Times
+- [VBLM](../blob/master/VBLM/README.txt): Variational Bayesian Linear Regression
