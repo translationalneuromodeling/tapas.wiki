@@ -9,7 +9,7 @@ This is the Wiki documentation for TAPAS. Since TAPAS is a collection of differe
 - [MPDCM](../blob/master/mpdcm/README.md): Massively Parallel DCM
 - [PhysIO](../blob/master/PhysIO/README.md): Physiological Noise Correction for fMRI 
     - [Frequently Asked Questions](FAQ)
-    - [Quickstart](QUICKSTART))
+    - [Quickstart](QUICKSTART)
 - [SEM](../blob/master/sem/README.md): SERIA Model for Eye Movements (saccades and anti-saccades) and Reaction Times
 - [VBLM](../blob/master/VBLM/README.txt): Variational Bayesian Linear Regression
 
