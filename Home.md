@@ -12,9 +12,3 @@ Here is the documentation for TAPAS' different components:
 - [PhysIO](../blob/master/PhysIO/README.md): Physiological Noise Correction for fMRI 
 - [SEM](../blob/master/sem/README.md): SERIA Model for Eye Movements (saccades and anti-saccades) and Reaction Times
 - [VBLM](../blob/master/VBLM/README.txt): Variational Bayesian Linear Regression
-
-
-Contributing
-------------
-
-For TAPAS developers, please consider the following [notes](notes) how to integrate a new toolbox into TAPAS.
