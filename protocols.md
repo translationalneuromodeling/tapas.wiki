@@ -1,2 +1,0 @@
-Protocol 07.12.2016:
-[2016_12_07_TAPAS_Meeting_Minutes.docx](/uploads/b6a12d599b2c1997076166653e3e8aac/2016_12_07_TAPAS_Meeting_Minutes.docx)
